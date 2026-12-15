@@ -1,0 +1,71 @@
+BP Track Metrics Registry — Code-list attribution and reuse notice
+https://bptrack.org/terms.html
+
+These publication CSVs are preliminary research-specific representations of
+the BP Track scientific registry, not official terminology distributions,
+clinical guidance, billing advice or a validated operational reference library.
+
+ORIGINAL BP TRACK CONTENT
+Original scientific specifications, explanatory documentation, diagrams and
+original analytical classifications are licensed upon publication under Creative
+Commons Attribution 4.0 International (CC BY 4.0), to the extent BP Track holds
+licensable rights: https://creativecommons.org/licenses/by/4.0/
+Credit the Blood Pressure Control Lab and BP Track Metrics Registry, identify
+the documentation snapshot when available, link to the license and indicate
+changes. See https://bptrack.org/releases/citation.html.
+Third-party codes, names, descriptions, value sets and other third-party
+material, institutional names, marks and software are excluded from this
+license. Their own applicable rights and terms remain in force. Nothing here
+limits public-domain uses or copyright exceptions.
+
+DIAGNOSIS AND PROCEDURE DATA (dx_px.csv)
+US ICD coding resources: https://www.cdc.gov/nchs/icd/icd-10-cm/
+CMS ICD resources: https://www.cms.gov/medicare/coding-billing/icd-10-codes
+HCPCS Level II: https://www.cms.gov/medicare/coding-billing/healthcare-common-procedure-system/quarterly-update
+CPT codes and descriptions are copyrighted by the American Medical Association
+(AMA). CPT is a trademark of the AMA. The research-specific publication
+projection omits descriptions for selected CPT-shaped identifiers; it retains
+their membership records. Applicable third-party rights are not waived.
+https://www.ama-assn.org/practice-management/cpt/cpt-licensing-frequently-asked-questions-faqs
+
+MEDICATION DATA (antihtn_rxcui.csv, antihtn_ndc.csv, dementia_med.csv)
+Data are derived in part from publicly available resources of the National
+Library of Medicine (NLM), National Institutes of Health, Department of Health
+and Human Services. NLM does not endorse BP Track or assume responsibility for
+it. Historical research lists do not necessarily reflect the most current or
+accurate RxNorm data. NLM-normalized RxNorm identifiers and names are public
+domain; separately licensed third-party vocabulary content is not thereby
+cleared. See https://www.nlm.nih.gov/research/umls/rxnorm/docs/termsofservice.html
+RxNorm citation: Nelson SJ, Zeng K, Kilbourne J, Powell T, Moore R. Normalized
+names for clinical drugs: RxNorm at 6 years. J Am Med Inform Assoc.
+2011;18(4):441–448. https://doi.org/10.1136/amiajnl-2011-000116
+NDC representations are research mappings, not a current FDA directory or
+evidence of approval. https://open.fda.gov/data/ndc/
+bp_medication_classes.csv is the original study-team class dictionary.
+
+PROVIDER DATA (provider_specialty.csv)
+Health Care Provider Taxonomy Code Set copyright is held by the AMA on behalf
+of the National Uniform Claim Committee (NUCC). Source correspondence:
+PCORnet CDM v1.14, PROVIDER_SPECIALTY_PRIMARY, citing NUCC 24.1.
+https://pcornet.org/wp-content/uploads/2024/12/2024_12_23_PCORnet_CDM_ValueSet_ReferenceFile_v1.14.xlsx
+Provider_class is the BP Track analytical classification, not an official
+NUCC or PCORnet classification. All 877 code-to-class mappings are included;
+source descriptions and taxonomy groupings are deferred pending redistribution
+clarification, and internal update metadata is omitted. Consult the above
+version-specific PCORnet value set or https://pcornet.org/data/common-data-model/
+for corresponding descriptions and groupings. Consult
+the NUCC terms for applicable conditions; BP Track does not grant a separate
+license to the underlying third-party taxonomy:
+https://nucc.org/index.php/nucc-structure-mainmenu-36/contact-us-mainmenu-34?id=111
+
+QUALITY MEASURE VALUE SETS
+Study-specific selections and historical adaptations draw on CMS165v14,
+legacy NQF0018 and other sources. They are not official measure expansions.
+Official specifications and third-party terms:
+https://ecqi.healthit.gov/sites/default/files/ecqm/measures/CMS165-v14.0.000-QDM.html
+https://vsac.nlm.nih.gov/
+No NCQA, AMA, NUCC, PCORnet or other third-party endorsement or permission is
+implied by this notice. Additional source-specific required notices may apply.
+
+Retain this notice and the associated documentation snapshot with the data.
+Questions: feedback@bptrack.org. Do not send patient-level data.

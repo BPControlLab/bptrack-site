@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 398" width="720" height="796" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+  <title id="title">Scientific reuse across medication intensification metrics</title>
+  <desc id="desc">Metrics 21, 27 and 35 reference a shared medication intensification definition through their respective numerator components. The definition references an antihypertensive medication code list and has an associated implementation mapping that documents the shared SAS query logic.</desc>
+<text x="180" y="16" text-anchor="middle" fill="#176b70" font-size="10" font-weight="650" letter-spacing="1.2">REPORTABLE METRICS</text>
+<g id="metric-21">
+<rect x="5" y="27" width="110" height="59" rx="4" fill="#176b70"/>
+<text x="60" y="45" text-anchor="middle" fill="#fff" font-size="12" font-weight="650">Metric 21</text>
+<text x="60" y="62" text-anchor="middle" fill="#fff" font-size="10.5">Medication</text>
+<text x="60" y="75" text-anchor="middle" fill="#fff" font-size="10.5">intensification</text>
+<g id="connector-1" fill="#789298" stroke="none"><path d="M59.3 85.3 H60.7 V100 H59.3 Z" fill="#789298" stroke="none" id="connector-1-shaft"/><polygon points="60,104.4 56.6,98.9 63.4,98.9" fill="#789298" stroke="none" id="connector-1-head"/></g>
+<rect x="5" y="105" width="110" height="40" rx="4" fill="#f1f7f7" stroke="#a9c5c7"/>
+<text x="60" y="121" text-anchor="middle" fill="#17384a" font-size="10.5" font-weight="600">Metric-specific</text>
+<text x="60" y="135" text-anchor="middle" fill="#526c75" font-size="10">numerator · NUM-</text>
+<g id="connector-2" fill="#789298" stroke="none"><path d="M59.35 144.35 H60.65 V163.65 H59.35 Z M59.35 162.35 H180.65 V163.65 H59.35 Z" fill="#789298" stroke="none" id="connector-2-shaft"/></g>
+</g>
+<g id="metric-27">
+<rect x="125" y="27" width="110" height="59" rx="4" fill="#176b70"/>
+<text x="180" y="45" text-anchor="middle" fill="#fff" font-size="12" font-weight="650">Metric 27</text>
+<text x="180" y="62" text-anchor="middle" fill="#fff" font-size="10.5">Non-primary-care</text>
+<text x="180" y="75" text-anchor="middle" fill="#fff" font-size="10.5">intensification</text>
+<g id="connector-3" fill="#789298" stroke="none"><path d="M179.3 85.3 H180.7 V100 H179.3 Z" fill="#789298" stroke="none" id="connector-3-shaft"/><polygon points="180,104.4 176.6,98.9 183.4,98.9" fill="#789298" stroke="none" id="connector-3-head"/></g>
+<rect x="125" y="105" width="110" height="40" rx="4" fill="#f1f7f7" stroke="#a9c5c7"/>
+<text x="180" y="121" text-anchor="middle" fill="#17384a" font-size="10.5" font-weight="600">Metric-specific</text>
+<text x="180" y="135" text-anchor="middle" fill="#526c75" font-size="10">numerator · NUM-</text>
+<g id="connector-4" fill="#789298" stroke="none"><path d="M179.35 144.35 H180.65 V163.65 H179.35 Z" fill="#789298" stroke="none" id="connector-4-shaft"/></g>
+</g>
+<g id="metric-35">
+<rect x="245" y="27" width="110" height="59" rx="4" fill="#176b70"/>
+<text x="300" y="45" text-anchor="middle" fill="#fff" font-size="12" font-weight="650">Metric 35</text>
+<text x="300" y="62" text-anchor="middle" fill="#fff" font-size="10.5">Telehealth</text>
+<text x="300" y="75" text-anchor="middle" fill="#fff" font-size="10.5">intensification</text>
+<g id="connector-5" fill="#789298" stroke="none"><path d="M299.3 85.3 H300.7 V100 H299.3 Z" fill="#789298" stroke="none" id="connector-5-shaft"/><polygon points="300,104.4 296.6,98.9 303.4,98.9" fill="#789298" stroke="none" id="connector-5-head"/></g>
+<rect x="245" y="105" width="110" height="40" rx="4" fill="#f1f7f7" stroke="#a9c5c7"/>
+<text x="300" y="121" text-anchor="middle" fill="#17384a" font-size="10.5" font-weight="600">Metric-specific</text>
+<text x="300" y="135" text-anchor="middle" fill="#526c75" font-size="10">numerator · NUM-</text>
+<g id="connector-6" fill="#789298" stroke="none"><path d="M299.35 144.35 H300.65 V163.65 H299.35 Z M179.35 162.35 H300.65 V163.65 H179.35 Z" fill="#789298" stroke="none" id="connector-6-shaft"/></g>
+</g>
+<g id="connector-7" fill="#789298" stroke="none"><path d="M179.3 162.3 H180.7 V174 H179.3 Z" fill="#789298" stroke="none" id="connector-7-shaft"/><polygon points="180,178.4 176.6,172.9 183.4,172.9" fill="#789298" stroke="none" id="connector-7-head"/></g>
+<g id="shared-definition">
+<rect x="12" y="179" width="336" height="81" rx="5" fill="#dceceb" stroke="#91babb"/>
+<text x="180" y="195" text-anchor="middle" fill="#176b70" font-size="9.5" font-weight="650" letter-spacing=".8">SHARED SCIENTIFIC DEFINITION</text>
+<text x="180" y="214" text-anchor="middle" fill="#17384a" font-size="12" font-weight="650">Medication intensification within 7 days</text>
+<text x="180" y="230" text-anchor="middle" fill="#31525e" font-size="10" font-family="monospace">DEF-VISIT-MED-INTENSIFICATION-7D</text>
+<text x="180" y="246" text-anchor="middle" fill="#526c75" font-size="10">New antihypertensive class within the specified window</text>
+</g>
+<g id="definition-references">
+<g id="connector-8" fill="#789298" stroke="none"><path d="M179.35 259.35 H180.65 V273.65 H179.35 Z M83.35 272.35 H180.65 V273.65 H83.35 Z M83.35 272.35 H84.65 V282.85 H83.35 Z" fill="#789298" stroke="none" id="connector-8-shaft"/><polygon points="84,287.3 80.6,281.8 87.4,281.8" fill="#789298" stroke="none" id="connector-8-head"/></g>
+<g id="connector-9" fill="#789298" stroke="none"><path d="M179.35 272.35 H264.65 V273.65 H179.35 Z M263.35 272.35 H264.65 V282.85 H263.35 Z" fill="#789298" stroke="none" id="connector-9-shaft"/><polygon points="264,287.3 260.6,281.8 267.4,281.8" fill="#789298" stroke="none" id="connector-9-head"/></g>
+</g>
+<g id="code-list">
+<rect x="5" y="288" width="158" height="47" rx="4" fill="#f1f7f7" stroke="#a9c5c7"/>
+<text x="84" y="305" text-anchor="middle" fill="#17384a" font-size="11" font-weight="650">Antihypertensive code list</text>
+<text x="84" y="321" text-anchor="middle" fill="#526c75" font-size="10" font-family="monospace">CL-MED-BP-RXCUI</text>
+</g>
+<g id="shared-implementation">
+<rect x="173" y="288" width="182" height="47" rx="4" fill="#17384a"/>
+<text x="264" y="305" text-anchor="middle" fill="#fff" font-size="11" font-weight="650">Shared implementation mapping</text>
+<text x="264" y="321" text-anchor="middle" fill="#d9e7ec" font-size="9.5">Linkage, timing and class novelty</text>
+</g>
+<g id="connector-10" fill="#789298" stroke="none"><path d="M263.35 334.35 H264.65 V346.85 H263.35 Z" fill="#789298" stroke="none" id="connector-10-shaft"/><polygon points="264,351.3 260.6,345.8 267.4,345.8" fill="#789298" stroke="none" id="connector-10-head"/></g>
+<g id="sas-query">
+<rect x="173" y="352" width="182" height="39" rx="4" fill="#edf2f6" stroke="#a9bdc9"/>
+<text x="264" y="368" text-anchor="middle" fill="#17384a" font-size="11" font-weight="650">SAS query</text>
+<text x="264" y="382" text-anchor="middle" fill="#526c75" font-size="10">Shared medication intensification logic</text>
+</g>
+</svg>

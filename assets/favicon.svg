@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="BP Track">
+  <rect width="64" height="64" rx="12" fill="#17384a"/>
+  <path d="M9 34h12l6-14 9 25 7-15h12" fill="none" stroke="#a9e2df" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

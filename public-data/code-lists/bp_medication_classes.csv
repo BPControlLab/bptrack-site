@@ -1,0 +1,14 @@
+BP medication classes,BP medication classes description
+centrally_acting,Centrally acting antihypertensive
+aldo_antagonist,Aldosterone antagonist
+ACE_inhibitor,ACE inhibitor
+ARB,Angiotensin receptor blocker
+renin_antagonist,Renin antagonist
+ERA,Endothelin receptor antagonist 
+dhp_ccb,Dihydropyridine (DHP) calcium channel blockers
+nondhp_ccb,Non-dihydropyridine (non-DHP) calcium channel blockers
+bb,Beta blocker
+alpha_blocker,Alpha blocker
+other_antihypertensive,“Other” (treated as a single class for metric calculation)
+vasodilator,Vasodilator
+any_diuretic,"K-sparing, Loop, and Thiazide"

@@ -1,0 +1,2127 @@
+Category,Description,code,codetype,Source
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,1100184,RX,CMS165v14
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,1308569,RX,CMS165v14
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 28 MG Extended Release Oral Capsule,1599803,RX,CMS165v14
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 14 MG Extended Release Oral Capsule,1599805,RX,CMS165v14
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 21 MG Extended Release Oral Capsule,1805420,RX,CMS165v14
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 7 MG Extended Release Oral Capsule,1805425,RX,CMS165v14
+Dementia,{7 (24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 14 MG Extended Release Oral Capsule) / 7 (24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 21 MG Extended Release Oral Capsule) / 7 (24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 28 MG Extended Release Oral Capsule) / 7 (24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 7 MG Extended Release Oral Capsule) } Pack,1858970,RX,CMS165v14
+Dementia,galantamine 4 MG Oral Tablet,310436,RX,CMS165v14
+Dementia,galantamine 8 MG Oral Tablet,310437,RX,CMS165v14
+Dementia,rivastigmine 3 MG Oral Capsule,312835,RX,CMS165v14
+Dementia,rivastigmine 6 MG Oral Capsule,312836,RX,CMS165v14
+Dementia,rivastigmine 1.5 MG Oral Capsule,314214,RX,CMS165v14
+Dementia,rivastigmine 4.5 MG Oral Capsule,314215,RX,CMS165v14
+Dementia,galantamine 12 MG Oral Tablet,579148,RX,CMS165v14
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,725021,RX,CMS165v14
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,725023,RX,CMS165v14
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,860695,RX,CMS165v14
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,860707,RX,CMS165v14
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,860715,RX,CMS165v14
+Dementia,galantamine hydrobromide 4 MG/ML Oral Solution,860901,RX,CMS165v14
+Dementia,memantine hydrochloride 10 MG Oral Tablet,996561,RX,CMS165v14
+Dementia,memantine hydrochloride 5 MG Oral Tablet,996571,RX,CMS165v14
+Dementia,{21 (memantine hydrochloride 10 MG Oral Tablet) / 28 (memantine hydrochloride 5 MG Oral Tablet) } Pack,996572,RX,CMS165v14
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,996594,RX,CMS165v14
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,996603,RX,CMS165v14
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,996609,RX,CMS165v14
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,996615,RX,CMS165v14
+Dementia,{7 (24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule) / 7 (24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule) / 7 (24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule) / 7 (24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule) } Pack,996624,RX,CMS165v14
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,996740,RX,CMS165v14
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,997220,RX,CMS165v14
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,997223,RX,CMS165v14
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,997226,RX,CMS165v14
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,997229,RX,CMS165v14
+Dementia,galantamine 4 MG Oral Tablet,10147088106,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,10147088206,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,10147088306,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,10147089103,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,10147089203,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,10147089303,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,10370034611,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,10370034709,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,10370034711,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,10370034811,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,10370034909,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,10370034911,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,11071083101,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,11071083201,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,11071084101,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,11071084201,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,12228029215,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,12228029230,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,12228029290,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,12280028430,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,12280028460,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,12280029115,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,12280029130,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,12280029160,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,12280029215,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,12280029230,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,12280029290,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,12280036715,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,12280036730,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,12280036790,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,12280038160,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,12280038960,NDC,Study team
+Dementia,galantamine hydrobromide 4 MG/ML Oral Solution,12578039910,NDC,Study team
+Dementia,galantamine hydrobromide 4 MG/ML Oral Solution,12578049010,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,13668010205,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,13668010210,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,13668010230,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,13668010240,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,13668010271,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,13668010274,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,13668010290,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,13668010305,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,13668010310,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,13668010326,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,13668010330,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,13668010371,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,13668010374,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,13668010390,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,13668022201,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,13668022205,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,13668022220,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,13668022230,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,13668022260,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,13668022274,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,13668022301,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,13668022305,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,13668022320,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,13668022330,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,13668022360,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,13668022374,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,13668057309,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,13925054012,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,16571077803,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,16571077809,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,16571077810,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,16571077850,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,16571077903,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,16571077909,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,16571077910,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,16571077950,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,16571085203,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,16571085303,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,16571085309,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,16571085403,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,16571085503,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,16571085509,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,16714011501,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,16714011502,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,16714011601,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,16714011602,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,16714011701,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,16714011702,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,16714038401,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,16714038402,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,16714038404,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,16714038405,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,16714038501,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,16714038502,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,16714038504,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,16714038505,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,16714095901,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,16714096001,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,16714096002,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,16714096101,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,16714096201,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,16714096202,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,16729012310,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,16729012315,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,16729012317,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,16729012344,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,16729012410,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,16729012415,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,16729012417,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,16729012444,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,17088001801,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,17088001901,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,17088002001,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,17088002101,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,17088010401,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,17088010501,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,17856032402,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,21695016930,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,21695016960,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,21695018430,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,21695023215,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,21695023260,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,21695059130,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,21695078730,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,24724002801,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,24724002803,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,24724002810,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,24724002901,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,24724002903,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,24724002910,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,24979000403,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,24979000406,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,24979000407,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,24979072204,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,24979072304,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,24979072404,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,26053012101,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,26053012201,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,26053015501,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,26053015601,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,26053021501,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,26053021601,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,26053029901,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,26053030001,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,27241007005,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,27241007006,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,27241007105,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,27241007106,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,27241009006,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,27241009050,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,27241009106,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,27241009150,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,27241009206,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,27241009250,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,27241009306,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,27241009350,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,29300017105,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,29300017116,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,29300017205,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,29300017216,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,29300024801,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,29300024810,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,29300024813,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,29300024819,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,29300024901,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,29300024910,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,29300024913,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,29300024919,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,29300025011,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,29300025087,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,29300025111,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,29300025187,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,31722013910,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,31722014010,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,31722073701,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,31722073705,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,31722073730,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,31722073731,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,31722073790,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,31722073801,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,31722073805,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,31722073830,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,31722073831,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,31722073890,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,31722080702,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,31722080732,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,31722080760,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,31722080802,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,31722080832,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,31722080860,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,33261080700,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,33261080730,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,33261080760,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,33261080790,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,33261081700,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,33261081730,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,33261081760,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,33261081790,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,33342002707,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,33342002710,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,33342002712,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,33342002715,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,33342002731,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,33342002744,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,33342002807,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,33342002810,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,33342002812,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,33342002815,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,33342002831,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,33342002844,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,33342002906,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,33342002907,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,33342002912,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,33342002960,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,33342003006,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,33342003007,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,33342003012,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,33342003060,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,33342006107,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,33342006110,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,33342006112,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,33342006628,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,33342008906,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,33342008909,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,33342008912,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,33342008915,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,33342009006,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,33342009009,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,33342009012,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,33342009015,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,33342009106,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,33342009109,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,33342009112,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,33342009115,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,33342009206,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,33342009209,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,33342009212,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,33342009215,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,33342021907,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,33342021912,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,33342022007,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,33342022012,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,33342022107,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,33342022112,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,33342022207,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,33342022212,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,33342029709,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,33342029712,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,33342029715,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,33342029809,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,33342029812,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,33342029815,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 14 MG Extended Release Oral Capsule,33342031207,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 14 MG Extended Release Oral Capsule,33342031210,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 14 MG Extended Release Oral Capsule,33342031212,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 28 MG Extended Release Oral Capsule,33342031307,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 28 MG Extended Release Oral Capsule,33342031310,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 28 MG Extended Release Oral Capsule,33342031356,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,35356010560,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,39328055112,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,42254030430,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,42254030530,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,42254030590,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,42291024690,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,42291025490,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,42291025590,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,42291055160,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,42291055260,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,42292000501,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,42292000506,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,42292000601,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,42292000606,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,42543070201,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,42543070205,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,42543070210,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,42543070230,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,42543070290,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,42543070301,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,42543070305,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,42543070310,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,42543070330,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,42543070390,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,42582031109,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,42582031118,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,42582031130,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,42582031209,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,42582031218,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,42582031230,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,42658011901,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,42658011904,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,42658011908,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,42658011951,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,42658012001,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,42658012004,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,42658012008,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,42658012051,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,42658013001,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,42658013004,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,42799095401,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,42799095402,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,42934030031,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,43063050090,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,43063065930,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,43063065990,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,43353016518,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,43353016553,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,43353017018,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,43353090505,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,43353098405,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,43547027503,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,43547027509,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,43547027511,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,43547027603,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,43547027609,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,43547027611,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,43547038203,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,43547038209,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,43547038210,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,43547038250,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,43547087803,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,43547087809,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,43547087811,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,43547087903,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,43547087909,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,43547087911,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,43975024203,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,43975024303,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,43975026403,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,43975026409,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,43975026603,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,43975026609,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,45963056004,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,45963056008,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,45963056030,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,45963056104,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,45963056108,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,45963056130,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,46708006310,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,46708006311,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,46708006330,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,46708006360,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,46708006371,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,46708006391,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,46708006410,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,46708006411,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,46708006430,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,46708006460,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,46708006471,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,46708006491,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,46708006510,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,46708006511,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,46708006530,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,46708006560,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,46708006571,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,46708006591,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,46708006610,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,46708006611,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,46708006630,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,46708006660,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,46708006671,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,46708006691,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,46708009210,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,46708009230,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,46708009291,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,46708009310,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,46708009330,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,46708009391,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,46708029510,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,46708029530,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,46708029590,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,46708029591,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,46708029610,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,46708029630,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,46708029690,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,46708029691,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,46708045110,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,46708045120,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,46708045130,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,46708045131,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,46708045142,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,46708045160,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,46708045191,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,46708045210,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,46708045220,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,46708045230,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,46708045231,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,46708045242,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,46708045260,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,46708045271,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,47335003118,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,47335003181,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,47335003183,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,47335003218,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,47335003281,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,47335003283,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,47335003318,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,47335003381,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,47335003383,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,47335003418,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,47335003481,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,47335003483,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,47335032108,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,47335032118,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,47335032186,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,47335032188,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,47335032208,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,47335032213,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,47335032218,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,47335032283,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,47335032286,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,47335032288,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,47335083508,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,47335083518,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,47335083583,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,47335083588,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,47335083608,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,47335083618,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,47335083683,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,47335083688,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,47335083708,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,47335083718,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,47335083783,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,47335083788,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,47781021605,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,47781021609,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,47781021630,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,47781021705,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,47781021709,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,47781021730,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,47781030403,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,47781030411,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,47781030503,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,47781030511,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,47781040503,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,47781040511,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,49884023205,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,49884023209,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,49884023211,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,49999075330,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,49999075430,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,49999075490,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,49999080430,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,49999080460,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,50090128500,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,50090128600,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,50090128700,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,50090262700,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,50090291000,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,50090353700,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090420300,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090443400,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090443401,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090443402,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090487700,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090583200,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090583201,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090583202,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,50090592600,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,50090592601,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,50090629100,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,50090629101,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,50090632900,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090640000,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090640001,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090640002,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,50090734800,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,50090734801,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090735601,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50090735602,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,50090736500,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,50228013910,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,50228013930,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,50228014010,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,50228014030,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,50268058711,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,50268058713,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50268058811,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,50268058813,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,50436997401,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,50436997501,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,50458038704,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,50458038730,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,50458038804,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,50458038830,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,50458039004,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,50458039060,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,50458039104,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,50458039160,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,50458039260,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,50458039660,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,50458039760,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,50458039860,NDC,Study team
+Dementia,galantamine hydrobromide 4 MG/ML Oral Solution,50458039910,NDC,Study team
+Dementia,galantamine hydrobromide 4 MG/ML Oral Solution,50458049010,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,51013030322,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,51013030420,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,51013030422,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,51079013830,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,51079013856,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,51079013930,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,51079013956,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51079046901,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51079046903,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51079046920,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51079047001,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51079047003,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51079047020,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,51079047101,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,51079047103,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,51079047120,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51079085201,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51079085203,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51079085301,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51079085303,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,51079085401,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,51079085403,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,51129284901,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,51129284902,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51129332501,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51129332502,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51129332901,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51129332902,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,51129412601,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,51129412602,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51129460201,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51129460202,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,51129461101,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,51129461102,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51129461201,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51129461202,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,51407005430,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,51407005530,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,51407005590,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,51407005630,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,51407005730,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,51407005790,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,51407028460,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,51407028560,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,51407032030,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51407090660,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51407090760,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,51407090860,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,51956000101,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,51956000107,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,51956000201,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,51956000207,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,51956000301,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,51956000307,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51990011102,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51990011103,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,51990011104,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51990011202,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51990011203,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,51990011204,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,51990011302,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,51990011303,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,51990011304,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,51991079305,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,51991079306,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,51991079310,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,51991079311,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,51991079333,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,51991079405,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,51991079406,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,51991079410,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,51991079411,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,51991079433,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,51991079505,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,51991079506,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,51991079510,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,51991079511,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,51991079533,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,51991079605,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,51991079606,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,51991079610,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,51991079611,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,51991079633,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,51991089730,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,51991089799,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,51991089830,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,51991089899,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,51991089930,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,51991089999,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,52125049219,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,52125051319,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,52125067619,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,52343008930,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,52343008990,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,52343008999,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,52343009030,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,52343009090,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,52343009099,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,52544004430,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,52605007110,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,52605007113,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,52605007116,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,52605007210,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,52605007213,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,52605007216,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,53746016910,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,53746016930,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,53746016960,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,53746017310,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,53746017330,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,53746017360,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,54569631000,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,54569631100,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,54838022106,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,54838022113,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,54838022152,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,54838022206,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,54838022213,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,54838022252,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,54868395200,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,54868395201,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,54868424500,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,54868451200,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,54868451201,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,54868516100,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,54868524000,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,54868533900,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,54868545300,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,54868565400,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,54868583900,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,54868614500,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,54868620700,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,54868620701,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,54868620800,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,55111030205,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,55111030210,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,55111030230,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,55111030290,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,55111033501,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,55111033505,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,55111033530,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,55111033560,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,55111035201,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,55111035205,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,55111035230,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,55111035260,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,55111035301,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,55111035305,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,55111035330,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,55111035360,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,55111035401,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,55111035405,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,55111035430,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,55111035460,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,55111035501,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,55111035505,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,55111035530,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,55111035560,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55111035605,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55111035610,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55111035630,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55111035678,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55111035679,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55111035690,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55111035705,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55111035710,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55111035730,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55111035778,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55111035779,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55111035790,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,55111040701,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,55111040705,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,55111040730,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,55111040760,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,55111040801,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,55111040805,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,55111040830,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,55111040860,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,55111040901,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,55111040905,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,55111040930,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,55111040960,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,55111059601,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,55111059605,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,55111059630,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,55111059660,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,55111059678,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,55111059679,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,55111059701,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,55111059705,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,55111059730,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,55111059760,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,55111059778,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,55111059779,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55154053600,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55154167803,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55154167809,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55154245000,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,55154266600,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,55154266700,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55154333800,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55154337800,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,55154415100,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,55154461508,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,55154461700,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,55154461800,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55154687600,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55154689100,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55154713300,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55154763200,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,55154763700,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55154788200,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55154788300,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55289015121,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55289015130,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,55289093730,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,55289093760,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55648031101,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55648031102,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55648031103,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55648031104,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55648031105,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55648031106,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55648031107,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,55648031108,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55648031201,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55648031202,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55648031203,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55648031204,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55648031205,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55648031206,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55648031207,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,55648031208,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,57237004960,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,57237005060,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,57237005160,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,57237019230,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,57237019290,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,57237019299,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,57237019305,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,57237019330,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,57237019390,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,57237019399,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,57315010801,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,57315010802,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,57315010901,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,57315010902,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,57315011001,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,57315011002,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,58864088630,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,58864088730,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,58864089530,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59115010933,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59115010990,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59115011033,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59115011090,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,59568050101,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,59568050201,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,59604038704,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,59604038730,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,59604038804,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,59604038830,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,59604039060,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,59604039104,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,59604039160,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,59604039260,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,59604039660,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,59604039765,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,59604039860,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,59604088106,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,59604088206,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,59604088306,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,59604089103,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,59604089203,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,59604089303,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,59651040430,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,59651040490,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,59651040530,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,59651040590,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,59651040630,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,59651040690,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,59651040730,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,59651040790,NDC,Study team
+Dementia,{7 (24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule) / 7 (24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule) / 7 (24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule) / 7 (24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule) } Pack,59651040828,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59746032901,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59746032903,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59746032905,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59746032910,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59746032912,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59746032930,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59746032990,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59746033001,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59746033003,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59746033005,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59746033010,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59746033012,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59746033030,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59746033090,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,59746033105,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,59746033110,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,59746033160,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,59746033205,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,59746033210,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,59746033260,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,59762000801,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,59762000901,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,59762001001,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59762024501,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59762024502,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59762024503,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,59762024504,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59762024601,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59762024602,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59762024603,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,59762024604,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,59762025001,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,59762025201,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,60429032110,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,60429032130,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,60429032190,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,60429032210,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,60429032230,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,60429032290,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,60429039360,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,60429039460,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,60429039560,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,60429039660,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,60505254200,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,60505254203,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,60505254206,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,60505254208,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,60505254300,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,60505254303,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,60505254306,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,60505254308,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,60505254400,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,60505254403,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,60505254406,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,60505254408,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,60505322000,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,60505322001,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,60505322003,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,60505322005,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,60505322006,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,60505322007,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,60505322008,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,60505322100,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,60505322101,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,60505322103,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,60505322105,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,60505322106,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,60505322107,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,60505322108,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,60505322200,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,60505322201,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,60505322203,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,60505322205,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,60505322206,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,60505322207,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,60505322208,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,60505322300,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,60505322301,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,60505322303,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,60505322305,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,60505322306,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,60505322307,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,60505322308,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,60505616205,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,60505620803,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,60505620903,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,60505620909,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,60505621003,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,60505621103,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,60505621109,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,60687017101,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,60687017111,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,60687017311,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,60687017357,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,60687018201,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,60687018211,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,60687018411,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,60687018457,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,60687029201,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,60687029211,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,60687030301,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,60687030311,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,60687057401,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,60687057411,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,60687077701,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,60687077711,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,60760054630,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,60760054690,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,60760054730,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,60760054790,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,61392055925,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,61392055930,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,61392055960,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,61442019205,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,61442019260,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,61442019305,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,61442019360,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,61786012419,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,61786028019,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,61786028102,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,61786028119,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,61919069290,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,61919075090,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62135089560,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62135089660,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,62135090060,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,62135090160,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,62135090260,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,62135090360,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,62135094305,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,62135094324,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,62135094337,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,62332006310,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,62332006330,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,62332006360,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,62332006371,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,62332006391,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,62332006410,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,62332006430,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,62332006460,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,62332006471,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,62332006491,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,62332006510,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,62332006530,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,62332006560,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,62332006571,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,62332006591,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,62332006610,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,62332006630,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,62332006660,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,62332006671,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,62332006691,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62332007510,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62332007520,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62332007530,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62332007531,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62332007542,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62332007560,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62332007591,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62332007610,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62332007620,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62332007630,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62332007631,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62332007642,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62332007660,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62332007671,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62332009210,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62332009230,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62332009290,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62332009291,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62332009310,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62332009330,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62332009390,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62332009391,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 21 MG Extended Release Oral Capsule,62559020730,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,62579039040,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,62579039060,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,62579039160,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,62579039260,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62584017750,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,62756014501,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,62756014502,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,62756014503,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,62756014513,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,62756014561,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,62756014586,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,62756014601,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,62756014602,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,62756014603,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,62756014613,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,62756014661,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,62756014686,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,62756014713,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,62756014761,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,62756014786,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,62756014813,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,62756014861,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,62756014886,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,62756019418,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,62756019481,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,62756019483,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62756044008,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62756044018,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62756044064,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62756044065,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62756044081,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62756044083,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62756044088,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62756044508,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62756044518,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62756044564,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62756044565,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62756044581,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62756044583,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62756044588,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62856024507,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62856024511,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62856024530,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62856024541,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62856024547,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62856024567,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62856024590,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62856024611,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62856024617,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62856024630,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62856024641,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62856024690,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,62856083130,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,62856083230,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62980012101,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62980012102,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62980012103,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62980012106,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62980012107,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,62980012108,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62980012201,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62980012202,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62980012203,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62980012206,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62980012207,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,62980012208,NDC,Study team
+Dementia,{21 (memantine hydrochloride 10 MG Oral Tablet) / 28 (memantine hydrochloride 5 MG Oral Tablet) } Pack,62980012301,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62980050401,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62980050402,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,62980050403,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62980050501,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62980050502,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,62980050503,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63187040130,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63304012810,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63304012811,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63304012820,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63304012830,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63304012831,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63304012877,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63304012890,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63304012910,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63304012911,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63304012920,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63304012930,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63304012931,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63304012977,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63304012990,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,63629111701,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,63629111801,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,63629195601,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,63629195701,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,63629198201,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,63629198301,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,63629198401,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,63629198501,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,63629206401,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,63629206402,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,63629206501,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,63629206502,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,63629206601,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,63629206602,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,63629214201,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,63629214301,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,63629222201,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,63629222301,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,63629236301,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,63629236401,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,63629236501,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,63629251101,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,63629251201,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,63629251301,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,63629251401,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,63629338301,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,63629338302,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,63629338303,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,63629338304,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63629363201,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63629452401,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63629452402,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63629521901,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63629521902,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63629521903,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,63629709001,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,63629715401,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,63629733301,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,63629733302,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,63629739701,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,63629739702,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,63629739703,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,63629739704,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,63629773201,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,63629773202,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63629805001,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,63629848301,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,63629880701,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,63629880702,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,63629884601,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,63629884602,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,63629928601,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63629932601,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63629932602,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63629932603,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,63711040510,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,63711041010,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,63739057610,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,63739057710,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,63739057810,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,63739057910,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63739064610,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,63739065210,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,63739065310,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,63739066710,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63739066810,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,63739067810,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,63739070833,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,63739099933,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,64239040403,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,64239040410,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,64239040450,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,64380074503,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,64380074530,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,64380077401,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,64380077403,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,64380077430,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,64380090704,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,64380090705,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,64380090707,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,64380090804,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,64380090805,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,64380090807,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,64679012101,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,64679012102,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,64679012103,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,64679012106,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,64679012107,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,64679012108,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,64679012201,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,64679012202,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,64679012203,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,64679012206,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,64679012207,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,64679012208,NDC,Study team
+Dementia,{21 (memantine hydrochloride 10 MG Oral Tablet) / 28 (memantine hydrochloride 5 MG Oral Tablet) } Pack,64679012301,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,64679031101,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,64679031102,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,64679031103,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,64679031104,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,64679031105,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,64679031106,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,64679031107,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,64679031108,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,64679031201,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,64679031202,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,64679031203,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,64679031204,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,64679031205,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,64679031206,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,64679031207,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,64679031208,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,64896112000,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,64896112003,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,64896112008,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,64896112100,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,64896112103,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,64896112108,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,64896112200,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,64896112203,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,64896112208,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,65162016906,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,65162017306,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,65162074934,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,65162078203,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,65162078209,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,65162078250,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,65162078303,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,65162078309,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,65162078350,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,65162078403,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,65162078409,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,65162078450,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,65162078503,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,65162078509,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,65162078550,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,65162082534,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,65162082634,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,65841072101,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,65841072105,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,65841072106,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,65841072110,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,65841072116,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,65841072130,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,65841072201,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,65841072205,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,65841072206,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,65841072210,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,65841072216,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,65841072230,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65841074901,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65841074905,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65841074906,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65841074910,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65841074916,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65841074930,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65841075001,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65841075005,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65841075006,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65841075010,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65841075016,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65841075030,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,65841075501,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,65841075510,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,65841075514,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,65841075530,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,65841075577,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,65841075601,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,65841075610,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,65841075614,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,65841075630,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,65841075677,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,65841075701,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,65841075710,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,65841075714,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,65841075730,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,65841075777,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65862032501,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65862032505,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65862032510,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65862032530,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65862032559,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65862032590,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,65862032599,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65862032601,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65862032605,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65862032614,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65862032630,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65862032639,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65862032690,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,65862032699,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,65862045819,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,65862045829,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,65862045860,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,65862045899,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,65862045919,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,65862045960,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,65862045971,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,65862045999,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,65862046049,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,65862046060,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,65862046081,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,65862046099,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,65862064805,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,65862064810,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,65862064860,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,65862064878,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,65862064905,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,65862064910,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,65862064960,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,65862064978,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,65862065005,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,65862065010,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,65862065060,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,65862065078,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,65862065105,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,65862065110,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,65862065160,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,65862065178,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,65862065203,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,65862065210,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,65862065260,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,65862065278,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,65862065299,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,65862065303,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,65862065310,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,65862065360,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,65862065378,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,65862065399,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,65862074401,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,65862074405,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,65862074430,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,65862074490,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,65862074499,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,65862074501,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,65862074505,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,65862074530,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,65862074590,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,65862074599,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,65862074601,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,65862074605,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,65862074630,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,65862074690,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,65862074699,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,66105073701,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,66105073703,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,66105073706,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,66105073709,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,66105073715,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,66105073901,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,66105073903,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,66105073906,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,66105073909,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,66105073915,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,66336054828,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,66544000101,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,66544000201,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,66544000401,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,66828001201,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,66828001301,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,66828001401,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,66828001501,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,67046012830,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67046012930,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,67046013430,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67046013630,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67046014407,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67046014414,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67046014415,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67046014421,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67046014428,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67046014430,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,67046045807,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,67046045814,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,67046045815,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,67046045820,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,67046045821,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,67046045828,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,67046045830,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,67046045860,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,67046143503,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67046145703,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,67046146703,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,67046147103,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,67046147603,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,67296205803,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67544009215,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67544009231,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67544009288,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,67544009289,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,67544050531,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,67544050532,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,67544059231,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,67544062631,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68071152303,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68071157209,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68071158003,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68071170009,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68071318303,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68071319209,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68071319809,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68071339603,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68071400803,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68071461309,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68071461509,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68084047701,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68084047711,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68084047801,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68084047811,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,68084049211,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,68084049221,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,68084055001,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,68084055011,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68084072501,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68084072511,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,68084072911,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,68084072921,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68084073401,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68084073411,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68151311409,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,68151413408,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68180022907,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68180022911,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68180022913,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68180023007,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68180023011,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68180023013,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,68180024602,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,68180024606,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,68180024609,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,68180024702,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,68180024706,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,68180024709,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,68180024711,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,68180024713,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,68180024802,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,68180024806,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,68180024809,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,68180024902,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,68180024906,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,68180024909,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,68180024911,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,68180024913,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,68180052706,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,68180052709,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68258714209,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,68382017701,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,68382017710,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,68382017714,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,68382017730,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,68382017777,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,68382017801,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,68382017810,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,68382017814,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,68382017830,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,68382017877,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,68382017901,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,68382017910,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,68382017914,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,68382017930,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,68382017977,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68382030201,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68382030205,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68382030206,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68382030210,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68382030216,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68382030230,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68382030277,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68382030301,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68382030305,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68382030306,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68382030310,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68382030316,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68382030330,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68382030377,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,68382034601,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,68382034605,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,68382034606,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,68382034610,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,68382034616,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,68382034630,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,68382034677,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,68382034701,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,68382034705,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,68382034706,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,68382034710,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,68382034716,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,68382034730,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,68382034777,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68382038801,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68382038805,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68382038810,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68382038814,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68382038830,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68382038877,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68382038901,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68382038905,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68382038910,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68382038914,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68382038930,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68382038977,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,68382052101,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,68382052105,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,68382052106,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,68382052110,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,68382052116,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,68382052130,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,68382052177,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,68382054606,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,68382054616,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,68382054630,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,68382054677,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,68382054706,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,68382054716,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,68382054730,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,68382054777,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,68382054806,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,68382054816,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,68382054830,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,68382054877,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,68382054906,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,68382054916,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,68382054930,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,68382054977,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68554503700,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68554503701,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68554503702,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68554503703,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68554503704,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68554503800,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68554503801,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68554503802,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68554503803,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,68554503804,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68788716503,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68788716506,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68788716509,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788763203,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788763206,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788763209,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68788773003,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68788773006,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68788773009,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788773203,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788773206,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788773209,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788820803,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788820806,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788820809,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68788864703,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68788864706,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68788864709,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788871103,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788871106,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788871109,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,68788975103,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68820006803,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68820006809,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68820006811,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,68820006812,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68820006903,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68820006909,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68820006911,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,68820006912,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,68999094305,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,68999094324,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,69150041503,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,69150041509,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,69150041510,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,69150041603,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,69150041609,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,69150041610,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,69189079301,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,69189088101,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,69189088301,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 28 MG Extended Release Oral Capsule,69238124703,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 28 MG Extended Release Oral Capsule,69238124709,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 14 MG Extended Release Oral Capsule,69238124803,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 14 MG Extended Release Oral Capsule,69238124809,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 7 MG Extended Release Oral Capsule,69238155203,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 7 MG Extended Release Oral Capsule,69238155209,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 21 MG Extended Release Oral Capsule,69238155303,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 21 MG Extended Release Oral Capsule,69238155309,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,69452010813,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,69452010819,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,69452010830,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,69452010832,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,69452010913,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,69452010919,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,69452010930,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,69452010932,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,69680016130,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,69680016230,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,69680016330,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,69680016430,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 14 MG Extended Release Oral Capsule,69680018330,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 28 MG Extended Release Oral Capsule,69680018530,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,69844003701,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,69844003702,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,69844003703,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,69844003801,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,69844003802,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,69844003803,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,70436000406,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,70436000506,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,70436000606,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,70436005404,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,70436005504,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,70436005506,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,70436005604,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,70436005704,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,70436005706,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,70518045200,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,70518080200,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,70518144500,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,70518166600,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,70518166601,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,70518301200,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,70518301201,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,70518329700,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,70518333800,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,70518333801,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,70518333802,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,70518438000,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,70518439200,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,70710119601,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,70710119607,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,70710119701,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,70710119707,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,70710119801,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,70710119807,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,70771111900,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,70771111901,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,70771111902,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,70771111904,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,70771111905,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,70771111906,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,70771112000,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,70771112001,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,70771112002,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,70771112004,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,70771112005,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,70771112006,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,70771132000,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,70771132001,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,70771132002,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,70771132003,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,70771132004,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,70771132005,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,70771132009,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,70771132102,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,70771132103,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,70771132104,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,70771132109,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,70771132202,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,70771132203,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,70771132204,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,70771132209,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,70771132302,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,70771132303,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,70771132304,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,70771132309,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,70771132402,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,70771132403,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,70771132404,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,70771132409,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,70771194901,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,70771194907,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,70771195001,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,70771195007,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,70771195101,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,70771195107,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,70786002701,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,70786002703,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,70786002801,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,70786002803,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,71034000730,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,71034000830,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,71034000930,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71093012701,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71093012703,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71093012705,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71093012706,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71093012801,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71093012803,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71093012805,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71093012806,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,71205094800,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,71205094830,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,71205094855,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,71205094860,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,71205094890,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,71209001203,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,71209001210,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,71209001303,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,71209001310,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,71209001403,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,71209001410,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,71209001503,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,71209001510,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71209001901,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71209001904,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71209001911,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71209002001,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71209002004,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71209002011,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,71335034601,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,71335034602,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335041601,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335041602,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335041603,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335058201,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335058202,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335058203,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335079201,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335079202,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335079203,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71335087601,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71335087602,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71335087603,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335090001,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335090002,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335090003,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335160301,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335160302,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335160303,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335160304,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,71335173201,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,71335173202,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,71335179801,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,71335179802,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335186301,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335186302,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335186303,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335186304,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335189901,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335189902,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335189903,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335189904,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335190801,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335190802,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335190803,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71335190804,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,71335201301,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,71335201302,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71335202201,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71335202202,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71335202203,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71335206501,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71335206502,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71335206503,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71335209301,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71335209302,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,71335209303,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335234601,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335234602,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335234603,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335243601,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335243602,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,71335243603,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,71335276601,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71610001118,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,71610088580,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,71610091160,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,71610091170,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,71610091180,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,71610097980,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,72162127603,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,72162135503,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,72162135509,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,72162144603,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,72162144703,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,72162144803,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,72162160803,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,72162160804,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,72162160903,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,72162161003,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72162200305,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72162200306,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72162200405,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72162200406,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,72162213600,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,72162213603,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,72162213605,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,72162213609,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,72162213700,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,72162213703,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,72162213705,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,72162213709,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,72162256606,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,72189003130,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,72189003160,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,72189003190,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,72189026590,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72189029430,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72189029460,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72189029490,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72189053860,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,72241001103,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,72241001110,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,72241001203,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,72241001210,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,72241001303,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,72241001310,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,72241001403,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,72241001410,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72578000301,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72578000305,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72578000310,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72578000314,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72578000330,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72578000377,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72578000401,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72578000405,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72578000410,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72578000414,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72578000430,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72578000477,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72603011801,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72603011901,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72603011902,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72606051402,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72606051404,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72606051502,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72606051504,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,72855010001,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,72855010002,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,72855010101,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,72855010102,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,72855010201,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,72855010202,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,72994000111,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,72994000211,NDC,Study team
+Dementia,24 HR donepezil hydrochloride 10 MG / memantine hydrochloride 28 MG Extended Release Oral Capsule,73190000430,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,75834013305,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,75834013360,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,75834013405,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,75834013460,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,75834013505,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,75834013560,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,75834013605,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,75834013660,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,76237027730,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,76237027830,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,82009011905,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,82009011910,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,82009012005,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,82009012010,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00054009020,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00054009021,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00054009029,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00054009120,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00054009121,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00054009129,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,00054009221,NDC,Study team
+Dementia,galantamine hydrobromide 4 MG/ML Oral Solution,00054013749,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,00078032306,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,00078032308,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,00078032315,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,00078032326,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,00078032344,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,00078032406,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,00078032408,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,00078032415,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,00078032444,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,00078032506,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,00078032508,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,00078032515,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,00078032544,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,00078032600,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,00078032606,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,00078032608,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,00078032615,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,00078032644,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,00078050115,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,00078050161,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,00078050215,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,00078050261,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00093060206,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00093068906,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00093073805,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00093073856,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00093073898,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00093073905,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00093073956,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00093073998,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,00093540719,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,00093540765,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,00093540819,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,00093540865,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00093732001,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00093732005,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00093732056,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00093732098,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00093732101,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00093732105,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00093732156,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00093732198,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,00093741706,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,00115112003,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,00115112008,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,00115112010,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,00115112103,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,00115112108,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,00115112110,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,00115112203,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,00115112208,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,00115112210,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,00121085005,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,00121085040,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00143974709,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00143974725,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00143974730,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00143974809,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00143974825,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00143974830,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00143974890,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00179020888,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00179172170,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00179172171,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00179172172,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,00228452903,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,00228452909,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00247181830,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00247181930,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00247181960,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00247212130,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00247212160,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,00378102505,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,00378102577,NDC,Study team
+Dementia,donepezil hydrochloride 23 MG Oral Tablet,00378102593,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00378110305,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00378110391,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00378110405,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00378110491,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00378272105,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00378272191,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00378272205,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00378272291,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,00378272305,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,00378272391,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00378514405,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00378514477,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00378514493,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00378514505,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00378514577,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00378514593,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,00378543505,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,00378543577,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,00378543593,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,00378543605,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,00378543677,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,00378543693,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,00378543705,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,00378543777,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,00378543793,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,00378543805,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,00378543877,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,00378543893,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00378810410,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00378810491,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,00378810510,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,00378810593,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,00378810610,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,00378810693,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,00378810710,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,00378810793,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00378810810,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00378810891,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,00378811210,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,00378811291,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,00378907016,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,00378907093,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,00378907116,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,00378907193,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,00378907216,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,00378907293,NDC,Study team
+Dementia,{21 (memantine hydrochloride 10 MG Oral Tablet) / 28 (memantine hydrochloride 5 MG Oral Tablet) } Pack,00456320014,NDC,Study team
+Dementia,{21 (memantine hydrochloride 10 MG Oral Tablet) / 28 (memantine hydrochloride 5 MG Oral Tablet) } Pack,00456320049,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,00456320212,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00456320511,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00456320521,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00456320522,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00456320560,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00456320563,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00456321010,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00456321011,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00456321021,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00456321022,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00456321060,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00456321063,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00527122105,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00527122106,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00527122110,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00527122205,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00527122206,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00527122210,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,00527194313,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00555013809,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00555013906,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00555013909,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,00555014009,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,00555102001,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,00555102004,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,00555102101,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,00555102104,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,00555102201,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,00555102204,NDC,Study team
+Dementia,memantine hydrochloride 2 MG/ML Oral Solution,00591301107,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,00591320844,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,00591320860,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,00591320944,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,00591320960,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,00591321044,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,00591321060,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,00591321144,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,00591321160,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,00591349605,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 8 MG Extended Release Oral Capsule,00591349630,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,00591349705,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 16 MG Extended Release Oral Capsule,00591349730,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,00591349805,NDC,Study team
+Dementia,24 HR galantamine hydrobromide 24 MG Extended Release Oral Capsule,00591349830,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00591387044,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00591387045,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00591387060,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00591387544,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00591387545,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00591387560,NDC,Study team
+Dementia,{21 (memantine hydrochloride 10 MG Oral Tablet) / 28 (memantine hydrochloride 5 MG Oral Tablet) } Pack,00591390087,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,00615136531,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,00615136539,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,00615136931,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,00615136939,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,00615138031,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,00615138039,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615552305,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615552331,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615552339,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00615552905,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00615552931,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00615552939,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00615650805,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00615650831,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00615650839,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00615651731,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00615651739,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00615651931,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00615651939,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00615652531,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00615652539,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,00615652631,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,00615652639,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00615754139,NDC,Study team
+Dementia,galantamine 8 MG Oral Tablet,00615754239,NDC,Study team
+Dementia,galantamine 12 MG Oral Tablet,00615754339,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00615762339,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615762439,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00615765339,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615765439,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615784205,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615784230,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615784239,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00615784330,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00615784339,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00615795105,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00615795130,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00615795139,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615795205,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615795230,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615795239,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00615810005,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00615810039,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00615819239,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,00615826439,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615831305,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615831328,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615831330,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00615831339,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00615831905,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00615831939,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,00781261406,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,00781261413,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,00781261460,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,00781261506,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,00781261513,NDC,Study team
+Dementia,rivastigmine 3 MG Oral Capsule,00781261560,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,00781261606,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,00781261613,NDC,Study team
+Dementia,rivastigmine 4.5 MG Oral Capsule,00781261660,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,00781261706,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,00781261713,NDC,Study team
+Dementia,rivastigmine 6 MG Oral Capsule,00781261760,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00781527401,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00781527406,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00781527410,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00781527413,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00781527431,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00781527492,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00781527501,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00781527506,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00781527510,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00781527513,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00781527531,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00781527592,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,00781527601,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,00781527610,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,00781527631,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Disintegrating Oral Tablet,00781527664,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,00781527701,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,00781527710,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,00781527731,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Disintegrating Oral Tablet,00781527764,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,00781730431,NDC,Study team
+Dementia,24 HR rivastigmine 0.192 MG/HR Transdermal System,00781730458,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,00781730931,NDC,Study team
+Dementia,24 HR rivastigmine 0.396 MG/HR Transdermal System,00781730958,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,00781731331,NDC,Study team
+Dementia,24 HR rivastigmine 0.554 MG/HR Transdermal System,00781731358,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00832111260,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00832111360,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00904624261,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00904624361,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00904635461,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00904635561,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00904640846,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00904640861,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00904640880,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00904640889,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00904640946,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00904640961,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00904640980,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00904640989,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,00904647761,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,00904647861,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00904650506,NDC,Study team
+Dementia,memantine hydrochloride 5 MG Oral Tablet,00904650561,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00904650606,NDC,Study team
+Dementia,memantine hydrochloride 10 MG Oral Tablet,00904650661,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,00904658761,NDC,Study team
+Dementia,24 HR memantine hydrochloride 7 MG Extended Release Oral Capsule,00904673461,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,00904673561,NDC,Study team
+Dementia,24 HR memantine hydrochloride 14 MG Extended Release Oral Capsule,00904673661,NDC,Study team
+Dementia,24 HR memantine hydrochloride 21 MG Extended Release Oral Capsule,00904673761,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,00904710404,NDC,Study team
+Dementia,rivastigmine 1.5 MG Oral Capsule,00904710761,NDC,Study team
+Dementia,24 HR memantine hydrochloride 28 MG Extended Release Oral Capsule,00615866239,NDC,Study team
+Dementia,galantamine 4 MG Oral Tablet,71335276602,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,87063030401,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,87063030420,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,87063030430,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,87063030460,NDC,Study team
+Dementia,donepezil hydrochloride 10 MG Oral Tablet,87063030490,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,87063030501,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,87063030520,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,87063030530,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,87063030560,NDC,Study team
+Dementia,donepezil hydrochloride 5 MG Oral Tablet,87063030590,NDC,Study team
