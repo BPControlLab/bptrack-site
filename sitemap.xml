@@ -2,734 +2,734 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://bptrack.org/registry/changelog.html</loc>
-    <lastmod>2026-12-15T20:48:56.730Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.694Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-PX-TELEHEALTH.html</loc>
-    <lastmod>2026-12-15T20:51:44.929Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.187Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-PX-OOO-BP-MONITORING.html</loc>
-    <lastmod>2026-12-15T20:51:44.928Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.186Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-PX-EMERGENCY-EM.html</loc>
-    <lastmod>2026-12-15T20:51:44.927Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.186Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-PROVIDER-SPECIALTY.html</loc>
-    <lastmod>2026-12-15T20:51:44.926Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.185Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-MED-DEMENTIA.html</loc>
-    <lastmod>2026-12-15T20:51:44.925Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.185Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-MED-BP-NDC.html</loc>
-    <lastmod>2026-12-15T20:51:44.924Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.185Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-MED-BP-FDC-NDC.html</loc>
-    <lastmod>2026-12-15T20:51:44.923Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.184Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-DX-PX-PALLIATIVE.html</loc>
-    <lastmod>2026-12-15T20:51:44.922Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.184Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-DX-PX-ESRD.html</loc>
-    <lastmod>2026-12-15T20:51:44.921Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.183Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-DX-PREGNANCY-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.920Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.183Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-DX-HF.html</loc>
-    <lastmod>2026-12-15T20:51:44.919Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.182Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-DX-DEPRESSION.html</loc>
-    <lastmod>2026-12-15T20:51:44.918Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.182Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-DX-ADVILL.html</loc>
-    <lastmod>2026-12-15T20:51:44.915Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.180Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/CALC-VISIT-SBP-DIFF-AFTER-MED-INTENSIFICATION-SD.html</loc>
-    <lastmod>2026-12-15T20:51:44.890Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.170Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/CALC-PAT-TELEHEALTH-VISITS-MP-SD.html</loc>
-    <lastmod>2026-12-15T20:51:44.889Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.170Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/CALC-PAT-SMBP-MEASUREMENT-DAYS-SD.html</loc>
-    <lastmod>2026-12-15T20:51:44.888Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.169Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/CALC-PAT-FIRST-VISIT-SBP-SD.html</loc>
-    <lastmod>2026-12-15T20:51:44.887Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.169Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/CALC-PAT-FIRST-VISIT-DBP-SD.html</loc>
-    <lastmod>2026-12-15T20:51:44.886Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.168Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-VISIT-UNCONTROLLED-BP-M9-11.html</loc>
-    <lastmod>2026-12-15T20:51:44.897Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.173Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-VISIT-TELEHEALTH-UNCONTROLLED-BP-M10-12.html</loc>
-    <lastmod>2026-12-15T20:51:44.896Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.173Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-VISIT-TELEHEALTH-ANY-HIGH-BP-M10-12.html</loc>
-    <lastmod>2026-12-15T20:51:44.895Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.172Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-VISIT-PRIOR-MED-INTENSIFICATION-M9-11-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.894Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.172Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-VISIT-ANY-HIGH-BP-M10-12.html</loc>
-    <lastmod>2026-12-15T20:51:44.893Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.172Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-TEAMCARE-NONPRIMARY-UNCONTROLLED-BP-M10-12.html</loc>
-    <lastmod>2026-12-15T20:51:44.892Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.171Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-PAT-HTN-CMS165V14-BPVISIT.html</loc>
-    <lastmod>2026-12-15T20:51:44.892Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.171Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-VISIT-TELEHEALTH-MED-INTENSIFICATION-7D.html</loc>
-    <lastmod>2026-12-15T20:51:44.914Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.180Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-VISIT-TELEHEALTH-BP-MEASURED.html</loc>
-    <lastmod>2026-12-15T20:51:44.913Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.179Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-VISIT-SMBP-AFTER-UNCONTROLLED-28D.html</loc>
-    <lastmod>2026-12-15T20:51:44.912Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.179Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-VISIT-NONPRIMARYCARE.html</loc>
-    <lastmod>2026-12-15T20:51:44.911Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.178Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-VISIT-MED-INTENSIFICATION-7D.html</loc>
-    <lastmod>2026-12-15T20:51:44.910Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.178Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-TELEHEALTH-HTNDX-VISITS.html</loc>
-    <lastmod>2026-12-15T20:51:44.909Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.178Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-TEAMCARE-NONPRIMARY-MED-INTENSIFICATION-7D.html</loc>
-    <lastmod>2026-12-15T20:51:44.908Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.177Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-FIRST-VISIT-TELEHEALTH.html</loc>
-    <lastmod>2026-12-15T20:51:44.907Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.177Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-FIRST-VISIT-BP-STAGE1.html</loc>
-    <lastmod>2026-12-15T20:51:44.906Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.177Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-FIRST-VISIT-BP-ELEVATED.html</loc>
-    <lastmod>2026-12-15T20:51:44.905Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.176Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-DEPRESSION-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.904Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.176Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-CAD-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.903Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.175Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-BPMED-FDC-2PLUS-CLASSES.html</loc>
-    <lastmod>2026-12-15T20:51:44.902Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.175Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-BPCONTROL-NQF0018-14090.html</loc>
-    <lastmod>2026-12-15T20:51:44.901Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.175Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-BPCONTROL-CMS165V14-14090.html</loc>
-    <lastmod>2026-12-15T20:51:44.899Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.174Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-BP-PATIENT-REPORTED.html</loc>
-    <lastmod>2026-12-15T20:51:44.898Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.174Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/index.html</loc>
-    <lastmod>2026-12-15T20:48:56.723Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.691Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-TELEHEALTH.html</loc>
-    <lastmod>2026-12-15T20:51:44.882Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.166Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-QUALIFYING.html</loc>
-    <lastmod>2026-12-15T20:51:44.881Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.166Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-PROVIDERSPEC-NONPRIMARYCARE.html</loc>
-    <lastmod>2026-12-15T20:51:44.880Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.165Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-PRIOR-MED-INTENSIFICATION.html</loc>
-    <lastmod>2026-12-15T20:51:44.879Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.165Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-MULTIPLE-BP-MEASUREMENTS.html</loc>
-    <lastmod>2026-12-15T20:51:44.878Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.165Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-HTN-DIAGNOSED.html</loc>
-    <lastmod>2026-12-15T20:51:44.877Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.164Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-BP-ADDRESSED.html</loc>
-    <lastmod>2026-12-15T20:51:44.876Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.164Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-AMBULATORY.html</loc>
-    <lastmod>2026-12-15T20:51:44.875Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.163Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-SMBP-MEASUREMENT-DAYS-MP.html</loc>
-    <lastmod>2026-12-15T20:51:44.874Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.163Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-SMBP-BILLING-MP.html</loc>
-    <lastmod>2026-12-15T20:51:44.873Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.162Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-NO-ESRD-HISTORY.html</loc>
-    <lastmod>2026-12-15T20:51:44.872Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.162Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-HTN-DX-BY-M6.html</loc>
-    <lastmod>2026-12-15T20:51:44.871Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.162Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-HTN-CMS165V14-BPVISIT.html</loc>
-    <lastmod>2026-12-15T20:51:44.870Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.161Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-FIRST-VISIT-DBP.html</loc>
-    <lastmod>2026-12-15T20:51:44.869Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.161Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-BPMED-EVIDENCE-MP.html</loc>
-    <lastmod>2026-12-15T20:51:44.868Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.160Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-AGE-18-85-MP.html</loc>
-    <lastmod>2026-12-15T20:51:44.867Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.160Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-MP-MONTHS-10-12.html</loc>
-    <lastmod>2026-12-15T20:51:44.865Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.160Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-MEASUREMENT-PERIOD.html</loc>
-    <lastmod>2026-12-15T20:51:44.864Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.159Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-CLINICAL-UNIT.html</loc>
-    <lastmod>2026-12-15T20:51:44.863Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.159Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-BP-LOWEST-ADJUSTED-SBP.html</loc>
-    <lastmod>2026-12-15T20:51:44.862Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.158Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-BP-ELIGIBLE.html</loc>
-    <lastmod>2026-12-15T20:51:44.858Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.157Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-BP-ELIGIBLE-DBP.html</loc>
-    <lastmod>2026-12-15T20:51:44.860Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.158Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/index.html</loc>
-    <lastmod>2026-12-15T20:48:56.725Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.692Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-VISIT-SMBP-AFTER-UNCONTROLLED-28D.html</loc>
-    <lastmod>2026-12-15T20:51:44.989Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.218Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-VISIT-SBP-DIFF-AFTER-MED-INTENSIFICATION-MEAN.html</loc>
-    <lastmod>2026-12-15T20:51:45.032Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.242Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-VISIT-NEW-SMBP-BETWEEN-VISITS.html</loc>
-    <lastmod>2026-12-15T20:51:44.987Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.217Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-VISIT-CONFIRMATORY-BP.html</loc>
-    <lastmod>2026-12-15T20:51:44.986Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.216Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-TELEHEALTH-HTNDX-VISITS.html</loc>
-    <lastmod>2026-12-15T20:51:44.984Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.216Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-TELEHEALTH-BP-ADDRESSED.html</loc>
-    <lastmod>2026-12-15T20:51:44.983Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.215Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-TEAMCARE-NONPRIMARY-MED-INTENSIFICATION-7D.html</loc>
-    <lastmod>2026-12-15T20:51:44.981Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.214Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-TELEHEALTH-VISITS-MP-SD.html</loc>
-    <lastmod>2026-12-15T20:51:45.031Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.242Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-SMBP-MEASUREMENT-DAYS-SD.html</loc>
-    <lastmod>2026-12-15T20:51:45.029Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.241Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-SMBP-BILLED-AMONG-EVIDENCE.html</loc>
-    <lastmod>2026-12-15T20:51:44.980Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.214Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-FIRST-VISIT-TELEHEALTH.html</loc>
-    <lastmod>2026-12-15T20:51:44.978Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.213Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-FIRST-VISIT-SBP-MEAN.html</loc>
-    <lastmod>2026-12-15T20:51:45.027Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.240Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-FIRST-VISIT-DBP-MEAN.html</loc>
-    <lastmod>2026-12-15T20:51:45.020Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.236Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-FIRST-VISIT-BP-STAGE1.html</loc>
-    <lastmod>2026-12-15T20:51:44.977Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.212Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-FIRST-VISIT-BP-ELEVATED.html</loc>
-    <lastmod>2026-12-15T20:51:44.975Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.211Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-DEPRESSION-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.973Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.211Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-CAD-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.972Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.210Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-BPMED-FDC-2PLUS-CLASSES.html</loc>
-    <lastmod>2026-12-15T20:51:44.969Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.209Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-BPCONTROL-NQF0018-14090.html</loc>
-    <lastmod>2026-12-15T20:51:44.966Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.209Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-BPCONTROL-CMS165V14-14090.html</loc>
-    <lastmod>2026-12-15T20:51:44.964Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.208Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-BP-PATIENT-REPORTED.html</loc>
-    <lastmod>2026-12-15T20:51:44.963Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.207Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/index.html</loc>
-    <lastmod>2026-12-15T20:48:56.729Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.694Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/implementation/index.html</loc>
-    <lastmod>2026-12-15T20:48:56.727Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.693Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/releases/status.html</loc>
-    <lastmod>2026-12-15T20:48:56.991Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.889Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/terms.html</loc>
-    <lastmod>2026-12-15T20:48:57.000Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.893Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/index.html</loc>
-    <lastmod>2026-12-15T20:48:56.728Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.693Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/about.html</loc>
-    <lastmod>2026-12-15T20:48:56.699Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.668Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/registry-overview.html</loc>
-    <lastmod>2026-12-15T20:48:56.729Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.694Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/releases/citation.html</loc>
-    <lastmod>2026-12-15T20:48:56.990Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.889Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metric-index.html</loc>
-    <lastmod>2026-12-15T20:48:56.728Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.693Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-BP-DIRECT-DEVICE.html</loc>
-    <lastmod>2026-12-15T20:51:44.957Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.203Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-BPCONTROL-CMS165V14-13080.html</loc>
-    <lastmod>2026-12-15T20:51:44.963Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.207Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-BPCONTROL-NQF0018-13080.html</loc>
-    <lastmod>2026-12-15T20:51:44.965Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.208Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-BPCONTROL-OOO-PRIORITY-CMS165V14-14090.html</loc>
-    <lastmod>2026-12-15T20:51:44.967Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.209Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-BPMED-TREATMENT.html</loc>
-    <lastmod>2026-12-15T20:51:44.970Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.210Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-CHF-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.972Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.210Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-DIABETES-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.974Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.211Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-FIRST-VISIT-BP-NORMAL.html</loc>
-    <lastmod>2026-12-15T20:51:44.976Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.212Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-FIRST-VISIT-BP-STAGE2.html</loc>
-    <lastmod>2026-12-15T20:51:44.978Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.212Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-FIRST-VISIT-DBP-SD.html</loc>
-    <lastmod>2026-12-15T20:51:45.026Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.239Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-FIRST-VISIT-SBP-SD.html</loc>
-    <lastmod>2026-12-15T20:51:45.028Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.240Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-SMBP-ANYEVIDENCE.html</loc>
-    <lastmod>2026-12-15T20:51:44.979Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.213Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-SMBP-MEASUREMENT-DAYS-MEAN.html</loc>
-    <lastmod>2026-12-15T20:51:45.028Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.241Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-PAT-TELEHEALTH-VISITS-MP-MEAN.html</loc>
-    <lastmod>2026-12-15T20:51:45.030Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.241Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-TEAMCARE-HTN-NONPRIMARYCARE.html</loc>
-    <lastmod>2026-12-15T20:51:44.981Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.214Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-TELEHEALTH-ANY-VISIT-PATIENTS.html</loc>
-    <lastmod>2026-12-15T20:51:44.982Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.215Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-TELEHEALTH-CONFIRMATORY-BP.html</loc>
-    <lastmod>2026-12-15T20:51:44.984Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.215Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-TELEHEALTH-MED-INTENSIFICATION-7D.html</loc>
-    <lastmod>2026-12-15T20:51:44.985Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.216Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-VISIT-MED-INTENSIFICATION-7D.html</loc>
-    <lastmod>2026-12-15T20:51:44.987Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.217Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-VISIT-REPEAT-4WEEKS-AFTER-UNCONTROLLED.html</loc>
-    <lastmod>2026-12-15T20:51:44.988Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.218Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-VISIT-SBP-DIFF-AFTER-MED-INTENSIFICATION-SD.html</loc>
-    <lastmod>2026-12-15T20:51:45.033Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.242Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/metrics/MET-VISIT-TELEHEALTH-BP-MEASURED.html</loc>
-    <lastmod>2026-12-15T20:51:44.990Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.218Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-BP-ADJUSTED.html</loc>
-    <lastmod>2026-12-15T20:51:44.851Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.153Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-BP-ELIGIBLE-SBP.html</loc>
-    <lastmod>2026-12-15T20:51:44.861Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.158Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-BP-LOWEST-ADJUSTED-DBP.html</loc>
-    <lastmod>2026-12-15T20:51:44.862Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.158Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-BP-SMBP.html</loc>
-    <lastmod>2026-12-15T20:51:44.863Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.158Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-DX-HTN.html</loc>
-    <lastmod>2026-12-15T20:51:44.864Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.159Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-MED-BP.html</loc>
-    <lastmod>2026-12-15T20:51:44.865Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.159Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-MP-MONTHS-9-11.html</loc>
-    <lastmod>2026-12-15T20:51:44.866Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.160Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-BPMED-2PLUS-CLASSES-MP.html</loc>
-    <lastmod>2026-12-15T20:51:44.867Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.160Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-BPMED-FDC-MP.html</loc>
-    <lastmod>2026-12-15T20:51:44.868Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.161Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-FIRST-VISIT-SBP.html</loc>
-    <lastmod>2026-12-15T20:51:44.869Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.161Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-HTN-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.870Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.161Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-HTN-NQF0018.html</loc>
-    <lastmod>2026-12-15T20:51:44.871Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.162Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-NO-HOSPICE-MP.html</loc>
-    <lastmod>2026-12-15T20:51:44.872Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.162Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-SMBP-EVIDENCE-MP.html</loc>
-    <lastmod>2026-12-15T20:51:44.873Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.163Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-PAT-TELEHEALTH-VISIT-COUNT-MP.html</loc>
-    <lastmod>2026-12-15T20:51:44.874Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.163Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-ANY-HIGH-BP-14090.html</loc>
-    <lastmod>2026-12-15T20:51:44.875Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.164Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-BP-MEASURED.html</loc>
-    <lastmod>2026-12-15T20:51:44.876Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.164Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-MED-INTENSIFICATION-7D.html</loc>
-    <lastmod>2026-12-15T20:51:44.877Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.164Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-NQF0018-BP-MEASURED.html</loc>
-    <lastmod>2026-12-15T20:51:44.878Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.165Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-PRIOR-QUALIFYING.html</loc>
-    <lastmod>2026-12-15T20:51:44.879Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.165Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-PROVIDERSPEC-NOTMISSING.html</loc>
-    <lastmod>2026-12-15T20:51:44.880Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.166Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-SBP-DIFF-AFTER-MED-INTENSIFICATION.html</loc>
-    <lastmod>2026-12-15T20:51:44.881Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.166Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/definitions/DEF-VISIT-UNCONTROLLED-BP-14090.html</loc>
-    <lastmod>2026-12-15T20:51:44.882Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.166Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-BP-DIRECT-DEVICE.html</loc>
-    <lastmod>2026-12-15T20:51:44.898Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.174Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-BPCONTROL-CMS165V14-13080.html</loc>
-    <lastmod>2026-12-15T20:51:44.899Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.174Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-BPCONTROL-NQF0018-13080.html</loc>
-    <lastmod>2026-12-15T20:51:44.900Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.174Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-BPCONTROL-OOO-PRIORITY-CMS165V14-14090.html</loc>
-    <lastmod>2026-12-15T20:51:44.901Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.175Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-BPMED-TREATMENT.html</loc>
-    <lastmod>2026-12-15T20:51:44.902Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.175Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-CHF-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.903Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.176Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-DIABETES-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.904Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.176Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-FIRST-VISIT-BP-NORMAL.html</loc>
-    <lastmod>2026-12-15T20:51:44.905Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.176Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-FIRST-VISIT-BP-STAGE2.html</loc>
-    <lastmod>2026-12-15T20:51:44.906Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.177Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-PAT-SMBP-BILLED-AMONG-EVIDENCE.html</loc>
-    <lastmod>2026-12-15T20:51:44.907Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.177Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-TELEHEALTH-ANY-VISIT-PATIENTS.html</loc>
-    <lastmod>2026-12-15T20:51:44.908Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.178Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-VISIT-CONFIRMATORY-BP.html</loc>
-    <lastmod>2026-12-15T20:51:44.909Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.178Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-VISIT-NEW-SMBP-BETWEEN-VISITS.html</loc>
-    <lastmod>2026-12-15T20:51:44.910Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.178Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-VISIT-REPEAT-4WEEKS-BP.html</loc>
-    <lastmod>2026-12-15T20:51:44.911Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.179Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-VISIT-TELEHEALTH-BP-ADDRESSED.html</loc>
-    <lastmod>2026-12-15T20:51:44.913Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.179Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/NUM-VISIT-TELEHEALTH-CONFIRMATORY-BP.html</loc>
-    <lastmod>2026-12-15T20:51:44.914Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.179Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-PAT-BPMED-FDC-2PLUS-CLASSES.html</loc>
-    <lastmod>2026-12-15T20:51:44.891Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.170Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-PAT-HTN-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.891Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.171Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-TELEHEALTH-HTNDX-VISITS-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.893Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.171Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-VISIT-HTNDX-PROVIDERSPEC-NOTMISSING.html</loc>
-    <lastmod>2026-12-15T20:51:44.894Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.172Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-VISIT-PRIOR-QUALIFYING-SMBP-EVIDENCE.html</loc>
-    <lastmod>2026-12-15T20:51:44.895Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.172Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-VISIT-TELEHEALTH-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.896Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.173Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/DEN-VISIT-UNCONTROLLED-BP-M10-12-CMS165V14.html</loc>
-    <lastmod>2026-12-15T20:51:44.897Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.173Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/CALC-PAT-FIRST-VISIT-DBP-MEAN.html</loc>
-    <lastmod>2026-12-15T20:51:44.884Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.167Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/CALC-PAT-FIRST-VISIT-SBP-MEAN.html</loc>
-    <lastmod>2026-12-15T20:51:44.887Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.169Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/CALC-PAT-SMBP-MEASUREMENT-DAYS-MEAN.html</loc>
-    <lastmod>2026-12-15T20:51:44.887Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.169Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/CALC-PAT-TELEHEALTH-VISITS-MP-MEAN.html</loc>
-    <lastmod>2026-12-15T20:51:44.889Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.170Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/components/CALC-VISIT-SBP-DIFF-AFTER-MED-INTENSIFICATION-MEAN.html</loc>
-    <lastmod>2026-12-15T20:51:44.890Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.170Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/index.html</loc>
-    <lastmod>2026-12-15T20:48:56.722Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.691Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-DX-CAD.html</loc>
-    <lastmod>2026-12-15T20:51:44.918Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.182Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-DX-DIABETES.html</loc>
-    <lastmod>2026-12-15T20:51:44.919Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.182Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-DX-HTN-PRIMARY.html</loc>
-    <lastmod>2026-12-15T20:51:44.919Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.183Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-DX-PREGNANCY-NQF0018.html</loc>
-    <lastmod>2026-12-15T20:51:44.921Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.183Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-DX-PX-FRAILTY.html</loc>
-    <lastmod>2026-12-15T20:51:44.922Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.184Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-DX-PX-SMBP.html</loc>
-    <lastmod>2026-12-15T20:51:44.923Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.184Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-MED-BP-FDC-RXCUI.html</loc>
-    <lastmod>2026-12-15T20:51:44.924Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.184Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-MED-BP-RXCUI.html</loc>
-    <lastmod>2026-12-15T20:51:44.925Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.185Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-PROVIDER-NONPRIMARYCARE.html</loc>
-    <lastmod>2026-12-15T20:51:44.926Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.185Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-PX-EM.html</loc>
-    <lastmod>2026-12-15T20:51:44.927Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.186Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-PX-HOSPICE.html</loc>
-    <lastmod>2026-12-15T20:51:44.928Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.186Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/code-lists/CL-PX-SNP.html</loc>
-    <lastmod>2026-12-15T20:51:44.929Z</lastmod>
+    <lastmod>2026-12-16T05:02:13.186Z</lastmod>
   </url>
   <url>
     <loc>https://bptrack.org/implementation/metric-output-lineage.html</loc>
-    <lastmod>2026-12-15T20:48:56.728Z</lastmod>
+    <lastmod>2026-12-16T04:59:50.693Z</lastmod>
   </url>
 </urlset>

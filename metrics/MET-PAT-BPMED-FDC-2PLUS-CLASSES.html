@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Use of fixed dose combination product among patients taking 2 or more classes of medications, % of patients – BP Track</title>
+<title>Fixed-dose combination prescribing among patients prescribed multiple antihypertensive medication classes, % of patients – BP Track</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-673991dd76b3d7f852d7e0f1e28960a1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-41f355bd273c46d2fb7e03ab3c9814bf.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-7a97ccd1ae942f0e7426ec19ba9dd0be.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -192,6 +192,7 @@ ul.task-list li input[type="checkbox"] {
   <li><a href="#metric-specification" id="toc-metric-specification" class="nav-link active" data-scroll-target="#metric-specification">Scientific specification</a>
   <ul class="collapse">
   <li><a href="#description" id="toc-description" class="nav-link" data-scroll-target="#description">Description</a></li>
+  <li><a href="#notes" id="toc-notes" class="nav-link" data-scroll-target="#notes">Notes</a></li>
   <li><a href="#denominator" id="toc-denominator" class="nav-link" data-scroll-target="#denominator">Denominator</a></li>
   <li><a href="#numerator" id="toc-numerator" class="nav-link" data-scroll-target="#numerator">Numerator</a></li>
   <li><a href="#scientific-dependencies" id="toc-scientific-dependencies" class="nav-link" data-scroll-target="#scientific-dependencies">Scientific dependencies</a></li>
@@ -216,7 +217,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Use of fixed dose combination product among patients taking 2 or more classes of medications, % of patients</h1>
+<h1 class="title">Fixed-dose combination prescribing among patients prescribed multiple antihypertensive medication classes, % of patients</h1>
 </div>
 
 
@@ -279,34 +280,42 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <section id="description" class="level3">
 <h3 class="anchored" data-anchor-id="description">Description</h3>
-<p>This metric describes the prevalence of fixed-dose combination antihypertensive use among patients with hypertension who have evidence of at least two BP medications representing at least two different BP medication classes.</p>
+<p>Among patients with hypertension prescribed at least two distinct antihypertensive medication classes during the Measurement Period, this metric reports the percentage prescribed at least one fixed-dose combination (FDC) antihypertensive product during that period.</p>
+</section>
+<section id="notes" class="level3">
+<h3 class="anchored" data-anchor-id="notes">Notes</h3>
+<ul>
+<li>Both the denominator and numerator use only prescriptions recorded in the participating health system’s PRESCRIBING table. External medication records and dispensing records may reflect prescribing decisions elsewhere and their availability may vary across sites.</li>
+<li>A single FDC prescription can establish eligibility if it represents at least two distinct qualifying classes. Prescriptions need not overlap in time.</li>
+<li>This measure describes prescribing patterns only. It does not establish concurrent use, adherence, or appropriateness of an FDC for an individual.</li>
+</ul>
 </section>
 <section id="denominator" class="level3">
 <h3 class="anchored" data-anchor-id="denominator">Denominator</h3>
 <p><a href="../components/DEN-PAT-BPMED-FDC-2PLUS-CLASSES.html">Patients with Hypertension Prescribed Two or More BP Medication Classes</a> (<code>DEN-PAT-BPMED-FDC-2PLUS-CLASSES</code>)</p>
-<p>Defines the denominator for Metric 7 as patients with hypertension per CMS165v14 who have evidence of at least two BP medications representing at least two different BP medication classes during the Measurement Period.</p>
+<p>The denominator includes patients meeting the CMS165v14 hypertension definition who were prescribed at least two distinct antihypertensive medication classes during the Measurement Period. One prescription may represent more than one qualifying class.</p>
 <section id="denominator-logic" class="level4">
 <h4 class="anchored" data-anchor-id="denominator-logic">Denominator logic</h4>
 <div class="bp-scientific-logic">
 <p><strong>All of the following must be true:</strong></p>
 <ul>
 <li><a href="../definitions/DEF-PAT-HTN-CMS165V14.html">Patient with Hypertension per CMS165v14</a> (<code>DEF-PAT-HTN-CMS165V14</code>)</li>
-<li><a href="../definitions/DEF-PAT-BPMED-2PLUS-CLASSES-MP.html">Patient with Two or More BP Medication Classes During the Measurement Period</a> (<code>DEF-PAT-BPMED-2PLUS-CLASSES-MP</code>)</li>
+<li><a href="../definitions/DEF-PAT-BPMED-2PLUS-CLASSES-MP.html">Patient Prescribed Two or More BP Medication Classes During the Measurement Period</a> (<code>DEF-PAT-BPMED-2PLUS-CLASSES-MP</code>)</li>
 </ul>
 </div>
 </section>
 </section>
 <section id="numerator" class="level3">
 <h3 class="anchored" data-anchor-id="numerator">Numerator</h3>
-<p><a href="../components/NUM-PAT-BPMED-FDC-2PLUS-CLASSES.html">Fixed-Dose Combination Use Among Patients Prescribed Multiple BP Medication Classes</a> (<code>NUM-PAT-BPMED-FDC-2PLUS-CLASSES</code>)</p>
-<p>Defines the numerator for Metric 7 as denominator-eligible patients who have evidence of a fixed-dose combination BP medication during the Measurement Period.</p>
+<p><a href="../components/NUM-PAT-BPMED-FDC-2PLUS-CLASSES.html">Fixed-Dose Combination Prescribing Among Patients Prescribed Multiple BP Medication Classes</a> (<code>NUM-PAT-BPMED-FDC-2PLUS-CLASSES</code>)</p>
+<p>The numerator includes patients in the Metric 7 denominator with at least one prescription for a fixed-dose combination antihypertensive product during the same Measurement Period.</p>
 <section id="numerator-logic" class="level4">
 <h4 class="anchored" data-anchor-id="numerator-logic">Numerator logic</h4>
 <div class="bp-scientific-logic">
 <p><strong>All of the following must be true:</strong></p>
 <ul>
 <li><a href="../components/DEN-PAT-BPMED-FDC-2PLUS-CLASSES.html">Patients with Hypertension Prescribed Two or More BP Medication Classes</a> (<code>DEN-PAT-BPMED-FDC-2PLUS-CLASSES</code>)</li>
-<li><a href="../definitions/DEF-PAT-BPMED-FDC-MP.html">Patient with Fixed-Dose Combination BP Medication During the Measurement Period</a> (<code>DEF-PAT-BPMED-FDC-MP</code>)</li>
+<li><a href="../definitions/DEF-PAT-BPMED-FDC-MP.html">Patient Prescribed a Fixed-Dose Combination BP Medication During the Measurement Period</a> (<code>DEF-PAT-BPMED-FDC-MP</code>)</li>
 </ul>
 </div>
 </section>
@@ -325,8 +334,8 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="../definitions/DEF-DX-HTN.html">Diagnosis of Hypertension</a> (<code>DEF-DX-HTN</code>)</li>
 <li><a href="../definitions/DEF-PAT-NO-HOSPICE-MP.html">Patient Without Hospice Services During the Measurement Period</a> (<code>DEF-PAT-NO-HOSPICE-MP</code>)</li>
 <li><a href="../definitions/DEF-PAT-NO-ESRD-HISTORY.html">Patient Without ESRD, Dialysis, or Renal Transplant History</a> (<code>DEF-PAT-NO-ESRD-HISTORY</code>)</li>
-<li><a href="../definitions/DEF-PAT-BPMED-2PLUS-CLASSES-MP.html">Patient with Two or More BP Medication Classes During the Measurement Period</a> (<code>DEF-PAT-BPMED-2PLUS-CLASSES-MP</code>)</li>
-<li><a href="../definitions/DEF-PAT-BPMED-FDC-MP.html">Patient with Fixed-Dose Combination BP Medication During the Measurement Period</a> (<code>DEF-PAT-BPMED-FDC-MP</code>)</li>
+<li><a href="../definitions/DEF-PAT-BPMED-2PLUS-CLASSES-MP.html">Patient Prescribed Two or More BP Medication Classes During the Measurement Period</a> (<code>DEF-PAT-BPMED-2PLUS-CLASSES-MP</code>)</li>
+<li><a href="../definitions/DEF-PAT-BPMED-FDC-MP.html">Patient Prescribed a Fixed-Dose Combination BP Medication During the Measurement Period</a> (<code>DEF-PAT-BPMED-FDC-MP</code>)</li>
 </ul>
 </section>
 <section id="code-list-dependencies" class="level3">
@@ -345,9 +354,7 @@ ul.task-list li input[type="checkbox"] {
 <li><a href="../code-lists/CL-PX-HOSPICE.html">Hospice service codes</a> (<code>CL-PX-HOSPICE</code>)</li>
 <li><a href="../code-lists/CL-DX-PX-ESRD.html">End-stage renal disease, dialysis, and renal transplant codes</a> (<code>CL-DX-PX-ESRD</code>)</li>
 <li><a href="../code-lists/CL-MED-BP-RXCUI.html">Antihypertensive medication RxCUIs</a> (<code>CL-MED-BP-RXCUI</code>)</li>
-<li><a href="../code-lists/CL-MED-BP-NDC.html">Antihypertensive medication NDCs</a> (<code>CL-MED-BP-NDC</code>)</li>
 <li><a href="../code-lists/CL-MED-BP-FDC-RXCUI.html">Fixed-dose combination antihypertensive medication RxCUIs</a> (<code>CL-MED-BP-FDC-RXCUI</code>)</li>
-<li><a href="../code-lists/CL-MED-BP-FDC-NDC.html">Fixed-dose combination antihypertensive medication NDCs</a> (<code>CL-MED-BP-FDC-NDC</code>)</li>
 </ul>
 </section>
 </section>
@@ -445,11 +452,9 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="additional-denominator-derivation" class="level3">
 <h3 class="anchored" data-anchor-id="additional-denominator-derivation">Additional denominator derivation</h3>
-<p>Patient meets the CMS165v14 hypertension denominator and has medication evidence during the Measurement Period for at least two BP medications representing at least two different BP medication classes.</p>
+<p>Among CMS165v14-eligible patients, count distinct qualifying classes across in-period prescriptions by patient. Require at least two classes, which may come from one or more orders.</p>
 <ul>
-<li><strong>PRESCRIBING_HTN</strong>: medication field <code>RXNORM_CUI</code>; code list <code>CL-MED-BP-RXCUI</code>; measurement-period flag <code>FLAG_MP#</code>; Use medication start date when available; otherwise use medication order date.</li>
-<li><strong>EXTERNAL_MEDS_HTN</strong>: medication field <code>RXNORM_CUI</code>; code list <code>CL-MED-BP-RXCUI</code>; measurement-period flag <code>FLAG_MP#</code>; Use medication start date when available; otherwise use medication order date.</li>
-<li><strong>DISPENSING_HTN</strong>: medication field <code>NDC</code>; code list <code>CL-MED-BP-NDC</code>; measurement-period flag <code>FLAG_MP#</code>; Use dispense date.</li>
+<li><strong>PRESCRIBING_HTN</strong>: medication field <code>RXNORM_CUI</code>; code list <code>CL-MED-BP-RXCUI</code>; measurement-period flag <code>FLAG_MP#</code>; Use RX_ORDER_DATE. If missing, use RX_START_DATE. Exclude records missing both dates.</li>
 </ul>
 <p>Medication class membership is determined using <strong>13 class indicators</strong>.</p>
 <details>
@@ -477,11 +482,9 @@ Show medication class fields
 </section>
 <section id="additional-numerator-derivation" class="level3">
 <h3 class="anchored" data-anchor-id="additional-numerator-derivation">Additional numerator derivation</h3>
-<p>Patient meets the Metric 7 denominator and has evidence during the Measurement Period of at least one fixed-dose combination antihypertensive medication.</p>
+<p>Require denominator eligibility and at least one in-period prescription whose RxCUI maps to FDC = 1.</p>
 <ul>
-<li><strong>PRESCRIBING_HTN</strong>: medication field <code>RXNORM_CUI</code>; code list <code>CL-MED-BP-FDC-RXCUI</code>; measurement-period flag <code>FLAG_MP#</code>; Use medication start date when available; otherwise use medication order date.</li>
-<li><strong>EXTERNAL_MEDS_HTN</strong>: medication field <code>RXNORM_CUI</code>; code list <code>CL-MED-BP-FDC-RXCUI</code>; measurement-period flag <code>FLAG_MP#</code>; Use medication start date when available; otherwise use medication order date.</li>
-<li><strong>DISPENSING_HTN</strong>: medication field <code>NDC</code>; code list <code>CL-MED-BP-FDC-NDC</code>; measurement-period flag <code>FLAG_MP#</code>; Use dispense date.</li>
+<li><strong>PRESCRIBING_HTN</strong>: medication field <code>RXNORM_CUI</code>; code list <code>CL-MED-BP-FDC-RXCUI</code>; measurement-period flag <code>FLAG_MP#</code>; Use RX_ORDER_DATE. If missing, use RX_START_DATE. Exclude records missing both dates.</li>
 </ul>
 </section>
 <section id="final-reported-value" class="level3">
@@ -1072,7 +1075,7 @@ Show technical output mapping
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>BP Track Metrics Registry · Blood Pressure Control Lab · Snapshot: 2026-12-15-r49643890416-a1</p>
+<p>BP Track Metrics Registry · Blood Pressure Control Lab · Snapshot: 2026-12-16-r49722640592-a1</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

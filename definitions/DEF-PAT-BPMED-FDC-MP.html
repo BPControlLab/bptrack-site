@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Patient with Fixed-Dose Combination BP Medication During the Measurement Period – BP Track</title>
+<title>Patient Prescribed a Fixed-Dose Combination BP Medication During the Measurement Period – BP Track</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -47,7 +47,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-673991dd76b3d7f852d7e0f1e28960a1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-41f355bd273c46d2fb7e03ab3c9814bf.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-7a97ccd1ae942f0e7426ec19ba9dd0be.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -209,7 +209,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Patient with Fixed-Dose Combination BP Medication During the Measurement Period</h1>
+<h1 class="title">Patient Prescribed a Fixed-Dose Combination BP Medication During the Measurement Period</h1>
 <p class="subtitle lead">DEF-PAT-BPMED-FDC-MP</p>
 </div>
 
@@ -263,7 +263,7 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="scientific-specification">Scientific specification</h2>
 <section id="description" class="level3">
 <h3 class="anchored" data-anchor-id="description">Description</h3>
-<p>Identifies a patient with evidence of a fixed-dose combination antihypertensive medication during the Measurement Period.</p>
+<p>During the Measurement Period, the patient has at least one qualifying PRESCRIBING record for a fixed-dose combination antihypertensive product.</p>
 </section>
 <section id="scientific-logic" class="level3">
 <h3 class="anchored" data-anchor-id="scientific-logic">Scientific logic</h3>
@@ -271,9 +271,9 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>All of the following must be true:</strong></p>
 <ul>
 <li><a href="DEF-MEASUREMENT-PERIOD.html">Measurement Period</a> (<code>DEF-MEASUREMENT-PERIOD</code>)</li>
-<li>The patient has evidence during the Measurement Period of at least one fixed-dose combination antihypertensive medication.
+<li>During the Measurement Period, the patient has at least one qualifying PRESCRIBING record for a fixed-dose combination antihypertensive product.
 <ul>
-<li>Code lists: <a href="../code-lists/CL-MED-BP-FDC-RXCUI.html">Fixed-dose combination antihypertensive medication RxCUIs</a> (<code>CL-MED-BP-FDC-RXCUI</code>); <a href="../code-lists/CL-MED-BP-FDC-NDC.html">Fixed-dose combination antihypertensive medication NDCs</a> (<code>CL-MED-BP-FDC-NDC</code>)</li>
+<li>Code list: <a href="../code-lists/CL-MED-BP-FDC-RXCUI.html">Fixed-dose combination antihypertensive medication RxCUIs</a> (<code>CL-MED-BP-FDC-RXCUI</code>)</li>
 </ul></li>
 </ul>
 </div>
@@ -290,7 +290,6 @@ ul.task-list li input[type="checkbox"] {
 <section id="code-lists" class="level3">
 <h3 class="anchored" data-anchor-id="code-lists">Code lists</h3>
 <ul>
-<li><a href="../code-lists/CL-MED-BP-FDC-NDC.html">Fixed-dose combination antihypertensive medication NDCs</a> (<code>CL-MED-BP-FDC-NDC</code>)</li>
 <li><a href="../code-lists/CL-MED-BP-FDC-RXCUI.html">Fixed-dose combination antihypertensive medication RxCUIs</a> (<code>CL-MED-BP-FDC-RXCUI</code>)</li>
 </ul>
 </section>
@@ -299,13 +298,15 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="used-by">Used by</h2>
 <p>Direct references from scientific registry objects (not an exhaustive list of indirect metric dependencies or SAS usage).</p>
 <ul>
-<li><a href="../components/NUM-PAT-BPMED-FDC-2PLUS-CLASSES.html">Fixed-Dose Combination Use Among Patients Prescribed Multiple BP Medication Classes</a> (<code>NUM-PAT-BPMED-FDC-2PLUS-CLASSES</code>)</li>
+<li><a href="../components/NUM-PAT-BPMED-FDC-2PLUS-CLASSES.html">Fixed-Dose Combination Prescribing Among Patients Prescribed Multiple BP Medication Classes</a> (<code>NUM-PAT-BPMED-FDC-2PLUS-CLASSES</code>)</li>
 </ul>
 </section>
 <section id="notes" class="level2">
 <h2 class="anchored" data-anchor-id="notes">Notes</h2>
 <ul>
-<li>Medication evidence may be identified from PRESCRIBING, EXTERNAL_MEDS, DISPENSING, or a combination of these sources.</li>
+<li>Use only PRESCRIBING records matched by RxCUI. Exclude EXTERNAL_MEDS and DISPENSING records.</li>
+<li>Use the prescription order date. Use the prescription start date only when the order date is missing. Exclude records missing both dates. The selected date must fall within the Measurement Period.</li>
+<li>Identify combination products using the curated FDC indicator. Separate prescriptions for individual components do not constitute a fixed-dose combination product.</li>
 </ul>
 
 
@@ -792,7 +793,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>BP Track Metrics Registry · Blood Pressure Control Lab · Snapshot: 2026-12-15-r49643890416-a1</p>
+<p>BP Track Metrics Registry · Blood Pressure Control Lab · Snapshot: 2026-12-16-r49722640592-a1</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;

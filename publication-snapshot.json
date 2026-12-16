@@ -1,7 +1,7 @@
 {
-  "snapshot_id": "2026-12-15-r49643890416-a1",
-  "built_at_utc": "2026-12-15T20:59:31+00:00",
-  "source_revision": "c1eb8daab5d484775444cc92468f741ad6c434c9",
+  "snapshot_id": "2026-12-16-r49722640592-a1",
+  "built_at_utc": "2026-12-16T05:07:18+00:00",
+  "source_revision": "853c89092d9466715144be0593b674e91e64b437",
   "registry_schema_version": "v1.0",
   "status": "preliminary",
   "scientific_specification_release": null,
@@ -11,6 +11,6 @@
     "quarto": "1.11.9",
     "renv": "1.3.1"
   },
-  "archive_tag": "snapshot-2026-12-15-r49643890416-a1",
-  "archive_url": "https://github.com/BPControlLab/bptrack-site/tree/snapshot-2026-12-15-r49643890416-a1"
+  "archive_tag": "snapshot-2026-12-16-r49722640592-a1",
+  "archive_url": "https://github.com/BPControlLab/bptrack-site/tree/snapshot-2026-12-16-r49722640592-a1"
 }

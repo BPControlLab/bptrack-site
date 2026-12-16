@@ -82,7 +82,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-673991dd76b3d7f852d7e0f1e28960a1.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-41f355bd273c46d2fb7e03ab3c9814bf.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-7a97ccd1ae942f0e7426ec19ba9dd0be.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -356,8 +356,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <section id="notes" class="level2">
 <h2 class="anchored" data-anchor-id="notes">Notes</h2>
 <ul>
-<li>For PRESCRIBING and EXTERNAL_MEDS records, medication timing is based on start date when available and otherwise order date.</li>
-<li>For DISPENSING records, medication timing is based on dispense date.</li>
+<li>For PRESCRIBING, use the prescription order date, falling back to the prescription start date only if the order date is missing.</li>
+<li>For EXTERNAL_MEDS, use the patient’s medication start date, falling back to the record date only if the start date is missing.</li>
+<li>For DISPENSING, use the dispensing date.</li>
+<li>Determine the date for each record before testing whether it falls within the Measurement Period. Exclude records with no usable date.</li>
 <li>Evidence from any one of the three medication sources is sufficient; evidence from multiple sources is not required.</li>
 </ul>
 </section>
@@ -850,7 +852,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>BP Track Metrics Registry · Blood Pressure Control Lab · Snapshot: 2026-12-15-r49643890416-a1</p>
+<p>BP Track Metrics Registry · Blood Pressure Control Lab · Snapshot: 2026-12-16-r49722640592-a1</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
